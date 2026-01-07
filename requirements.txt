@@ -1,0 +1,2 @@
+# Python 3.13+ requirements for Todo App
+# No external dependencies required for Phase I - Interactive In-Memory Console App

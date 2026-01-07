@@ -46,11 +46,12 @@ description: "Task list template for feature implementation"
 
 ## Phase 1: Setup (Shared Infrastructure)
 
-**Purpose**: Project initialization and basic structure
+**Purpose**: Project initialization and basic structure following constitution principles
 
-- [ ] T001 Create project structure per implementation plan
-- [ ] T002 Initialize [language] project with [framework] dependencies
-- [ ] T003 [P] Configure linting and formatting tools
+- [ ] T001 Create project structure per implementation plan ensuring separation of concerns
+- [ ] T002 Initialize [language] project with [framework] dependencies following language best practices (PEP8/ESLint)
+- [ ] T003 [P] Configure linting and formatting tools to enforce constitution standards
+- [ ] T004 [P] Setup error handling framework per constitution requirements
 
 ---
 
@@ -59,17 +60,18 @@ description: "Task list template for feature implementation"
 **Purpose**: Core infrastructure that MUST be complete before ANY user story can be implemented
 
 **⚠️ CRITICAL**: No user story work can begin until this phase is complete
+**Constitution Check**: Verify adherence to Correctness, Simplicity First, and Phase Isolation principles
 
 Examples of foundational tasks (adjust based on your project):
 
-- [ ] T004 Setup database schema and migrations framework
-- [ ] T005 [P] Implement authentication/authorization framework
-- [ ] T006 [P] Setup API routing and middleware structure
-- [ ] T007 Create base models/entities that all stories depend on
-- [ ] T008 Configure error handling and logging infrastructure
-- [ ] T009 Setup environment configuration management
+- [ ] T005 Create base models/entities that all stories depend on with clear separation of concerns
+- [ ] T006 [P] Setup error handling and logging infrastructure per constitution
+- [ ] T007 Setup environment configuration management for phase-appropriate storage
+- [ ] T008 [P] Configure basic CLI/web interface framework per current phase requirements
+- [ ] T009 Implement core business logic with predictable behavior (Correctness principle)
 
 **Checkpoint**: Foundation ready - user story implementation can now begin in parallel
+**Phase Validation**: Verify current phase operates as independently functional system per Phase Isolation principle
 
 ---
 
@@ -170,6 +172,12 @@ Examples of foundational tasks (adjust based on your project):
   - Or sequentially in priority order (P1 → P2 → P3)
 - **Polish (Final Phase)**: Depends on all desired user stories being complete
 
+### Constitution Compliance Dependencies
+
+- **Phase Isolation Verification**: Each phase must be independently functional before proceeding
+- **Simplicity First Check**: Verify no over-engineering beyond current phase requirements
+- **Correctness Validation**: Ensure business logic remains accurate and predictable
+
 ### User Story Dependencies
 
 - **User Story 1 (P1)**: Can start after Foundational (Phase 2) - No dependencies on other stories
@@ -217,15 +225,26 @@ Task: "Create [Entity2] model in src/models/[entity2].py"
 2. Complete Phase 2: Foundational (CRITICAL - blocks all stories)
 3. Complete Phase 3: User Story 1
 4. **STOP and VALIDATE**: Test User Story 1 independently
-5. Deploy/demo if ready
+5. **Constitution Check**: Verify Phase Isolation - system works independently
+6. Deploy/demo if ready
 
-### Incremental Delivery
+### Phase-Based Delivery (Constitution Compliant)
 
-1. Complete Setup + Foundational → Foundation ready
-2. Add User Story 1 → Test independently → Deploy/Demo (MVP!)
-3. Add User Story 2 → Test independently → Deploy/Demo
-4. Add User Story 3 → Test independently → Deploy/Demo
-5. Each story adds value without breaking previous stories
+1. Complete Setup + Foundational → Foundation ready with constitution compliance
+2. Complete Phase I → Test independently → Validate in-memory console functionality
+3. Add User Story 1 → Test independently → Deploy/Demo (Phase I MVP!)
+4. Add Phase II components → Test independently → Deploy/Demo (Web App!)
+5. Add Phase III components → Test independently → Deploy/Demo (AI Integration!)
+6. Add Phase IV components → Test independently → Deploy/Demo (K8s Deployment!)
+7. Add Phase V components → Test independently → Deploy/Demo (Cloud Native!)
+8. Each phase adds value while maintaining independence per constitution
+
+### Constitution Validation Points
+
+- After each phase completion: Verify Phase Isolation principle
+- Before each phase transition: Verify Simplicity First (no over-engineering)
+- Throughout development: Verify Correctness (predictable business logic)
+- At each checkpoint: Verify Developer Clarity (readable, documented code)
 
 ### Parallel Team Strategy
 

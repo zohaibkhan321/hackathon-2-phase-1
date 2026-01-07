@@ -31,7 +31,21 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+### Phase-Specific Constitution Compliance:
+- **Phase I (In-Memory Console App)**: Verify in-memory storage approach, CLI interface design, and modular structure requirements
+- **Phase II (Full-Stack Web App)**: Verify RESTful API design, persistent storage integration, and frontend-backend separation
+- **Phase III (AI-Powered Chatbot)**: Verify natural language processing integration and intent recognition capabilities
+- **Phase IV (Kubernetes Deployment)**: Verify containerization readiness and local cluster deployment support
+- **Phase V (Cloud Deployment)**: Verify event-driven architecture and service-to-service communication via Dapr
+
+### General Constitution Requirements:
+- **Correctness**: Business logic must be accurate and predictable
+- **Simplicity First**: No over-engineering for future phases beyond what is necessary
+- **Phase Isolation**: Architecture must support independent functionality of each phase
+- **Extensibility**: Design decisions must support future phase evolution
+- **Developer Clarity**: Code must be readable with proper documentation
+- **Technology Standards**: Follow language best practices (PEP8, ESLint) and separation of concerns
+- **Error Handling**: Explicit error handling and edge case coverage required
 
 ## Project Structure
 
